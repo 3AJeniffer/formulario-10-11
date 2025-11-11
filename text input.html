@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: rgb(139, 112, 165);
+        }
+
+        label{
+            color: rgb(227, 166, 227);
+        }
+
+        input {
+            color: rgb(0, 0, 0);
+        }
+    </style>
+
+</head>
+<body>
+    <form action="mailto:santanajeniffer503@gmail.com">
+        <label fname="nome1">Nome:</label><br>
+          <input type="text" id="fname" name="fname">
+          <br>
+          <label for="lname">Sobrenome:</label><br>
+          <input type="text" id="lname" name="lname" value=""><br><br>
+        <input type="submit" value="Enviar"><br><br>
+        <input type="reset" value="Limpar"><br><br>
+        <input type="button" value="Imprimir" onclick="print()">
+    </form>
+      <h2>Textarea</h2>
+    <br>
+        <label for="area">digite a sua opinião?</label><br>
+        <textarea id="area" name="message" rows="10" cols="30"></textarea><br><br>
+        <input type="submit">
+    <br>
+
+    <br>
+    <label for="dt_nacimento">Data de Nascimento:</label><br>
+    <input type="datetime-local" id="dt_hora" name="hora_nascimento" value="">
+    <input type="time" id="hora" name="hora_nascimento" value="">
+    <input type="submit" value="Enviar">
+    <input type="reset" value="Limpar">
+    <input type="button" value="Imprimir" onclick="print()">
+</body>
+</html>
