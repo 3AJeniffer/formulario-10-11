@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        input[type=text]{
+            width: 130px;
+            box-sizing: border-box;
+            border: 2px solid #ccc;
+            border-radius: 4px;
+            font-size: 16px;
+            background-color: white;
+            background-position: 10px 10px;
+            background-repeat: no-repeat;
+            padding: 5px 10px 10px 10px;
+            transition: width 0.4s ease-in-out;
+
+        }
+        
+        input[type=text].icone{
+            background-color: white;
+            background-image: url('icone.png');
+            background-position: 5px 5px;
+            background-size: 25px 25px;
+            background-repeat: no-repeat;
+            padding-left: 30px;
+        }
+
+   input[type=text]:focus{
+    width: 100%;
+   }
+
+        
+
+    </style>
+</head>
+<body>
+    <form>
+        <label for="fname">Nome:</label>
+        <input type="text" id="fname" name="fname" value="Jeniffer">
+        <label for="lname">Sobrenome:</label>
+        <input type="text" id="lname" name="lname" value="Santana"><br><br>
+        <label for="lpesquisa">Pesquisa:</label>
+        <input class="icone" type="text" id="lpesquisa" name="lpesquisa" value=""><br><br>
+        <input type="submit" value="Enviar">
+        <input type="reset" value="Redefinir">
+        <input type="text" name="se"ç>
+
+    </form>
+</body>
+</html>

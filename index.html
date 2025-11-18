@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário</title>
+</head>
+<body>
+    <h2>Radio Button</h2>
+    <form>
+        <input type="radio" id="casado" name="est_civil" value="casado">
+        <label for="casado">Casado</label><br>
+
+        <input type="radio" id="solteiro" name="est_civil" value="solteiro">
+        <label for="solteiro">Solteiro</label><br>
+
+        <input type="radio" id="viuvo" name="est_civil" value="viuvo">
+        <label for="viuvo">Viúvo</label><br>
+
+        <input type="submit" value="Enviar">
+        <br>
+    </form>
+
+
+     <form>
+        <fieldset>
+            <legend>Meios de Trasportes</legend>
+        <input type="checkbox" id="veiculo1" name="veicuo1" value="Bike">
+        <label for="veiculo1">Bicicleta</label><br>
+
+        <input type="checkbox" id="veiculo2" name="veicuo1" value="Carro">
+        <label for="veiculo2">Carro</label><br>
+
+        <input type="checkbox" id="veiculo3" name="veicuo1" value="Moto">
+        <label for="veiculo3">Bicicleta</label><br>
+        <input type="submit" value="Enviar">
+    </fieldset>
+        <br>
+    </form>
+    <form>
+
+        <label for="cars">Selecione um Carro:</label>
+
+        <section id="cars" name="carros">
+            <option value="volvo">Volvo</option>
+            <option value="toyota" selected>Corolla</option>
+            <option value="honda">Civic</option>
+            <option value="volskwagem">T-Cross</option>
+        </section>
+        <input type="submit" value="Enviar">
+
+        <optgroup label="Carros Alemães">
+            <option value="mercedes">Mercedes</option>
+            <option value="audi">Audi</option>
+        </optgroup><br>
+        
+        <input list="browsers" name="b">
+        <datalist id="browsers">
+            <option value="Internet Explorer">
+                <option value="Firefox">
+                    <option value="Chrome">
+        </datalist>
+        <br>
+
+        <label for="favcolor">Selecione a sua cor favorita:</label>
+        <input type="color" id="favcolor" name="favcolor" value="#87CEEB">
+        <input type="submit">
+        <br>
+
+        <label for="myfile">Selecione um aquivo:</label>
+        <input type="file" id="myfile" name="arquivo"><br><br>
+        <input type="submit" value="Enviar">
+        <br>
+
+        <label for="myfile">Selecione um aquivo:</label>
+        <input type="file" id="myfile" name="arquivo" accept="image/png" multiple><br><br>
+        <input type="submit" value="Enviar">
+        <br>
+        <h2>MaxLength</h2>
+        <label for="fname">Nome:</label><br>
+        <input type="text" id="fname" name="fname" value="" maxlength="10"><br>
+        <label for="lname">Sobrenome:</label><br>
+        <input type="text" id="lname" name="lname" value=""><br><br>
+        <input type="submit" value="Submit">
+        <input type="reset" value="Redefinir">
+        <br>
+        <h2>Autofocus</h2>
+        <label for="fname">Nome:</label><br>
+        <input type="text" id="fname" name="fname" value="" autofocus><br>
+        <input type="reset" value="Redefinlabel for="lname" >Sobrenome:</label><br>
+        <input type="text" id="lname" name="lname" value=""><br><br>
+        <input type="submit" value="Submit">ir">
+        <br>
+
+        <h2>Required</h2>
+        <label for="username">Nome:</label><br>
+        <input type="text" id="username" name="username" value="" required><br>
+        <label for="pwd">Password:</label>
+        <input type="password" id="pwd" name="pwd" value=""><br><br>
+        <input type="submit" value="Submit">
+        <br>
+
+        <h2>Placeholder</h2>
+
+        <label for="fname">Nome:</label><br>
+        <input type="text" id="fname" name="fname" value="" autofocus placeholder="nome"><br>
+
+
+    </form>
+
+    
+    
+    
+</body>
+</html>
